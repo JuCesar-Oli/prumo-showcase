@@ -21,6 +21,26 @@ A ideia central é ser **explicável**: o app nunca muda a minha prioridade sozi
 | **Finanças, estudos e notícias** | Painéis complementares para a rotina |
 | **Widget** | Janela compacta com o essencial do dia |
 
+## Telas
+
+> As imagens usam uma **base fictícia** montada só para a vitrine (pessoa, vagas, concursos e compromissos de exemplo). Nenhuma conta real foi lida.
+
+| Hoje: prioridades com o motivo | Agenda da semana |
+|---|---|
+| ![Hoje](imagens/01-hoje.png) | ![Agenda](imagens/02-agenda.png) |
+
+| Tarefas de todas as origens | Vagas com nota de compatibilidade |
+|---|---|
+| ![Tarefas](imagens/03-tarefas.png) | ![Vagas](imagens/04-vagas.png) |
+
+| Análise da vaga: pontos fortes e lacunas | Concursos e sites acompanhados |
+|---|---|
+| ![Aderência](imagens/05-vaga-aderencia.png) | ![Concursos e sites](imagens/06-concursos-e-sites.png) |
+
+| Relatório diário |
+|---|
+| ![Relatório diário](imagens/07-relatorio-diario.png) |
+
 ## Arquitetura
 
 ```
